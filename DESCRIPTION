@@ -1,0 +1,32 @@
+Package: clustPear
+Type: Package
+Title: Marginal Pearson Correlation for Clustered Data
+Version: 0.1.0
+Date: 2026-12-14
+Authors@R: c(
+    person("Owen", "Visser",
+           email = "owviss@gmail.com",
+           role = c("aut", "cre")),
+    person("Somnath", "Datta",
+           role = "aut")
+    )
+Description: Estimates marginal Pearson correlation for clustered data
+    with potentially informative cluster and subgroup sizes. Implements
+    non-weighted, cluster-weighted, and observation-pair-weighted
+    correlation estimators. Observation-pair-weighted estimation is
+    performed using empirical rank-grid averaging or empirical
+    quantile-grid averaging. Variance estimation is based on the
+    cluster-sandwich delta method. Optional sampling weights can be
+    incorporated into correlation estimation.
+License: GPL-3
+Encoding: UTF-8
+Suggests: testthat (>= 3.0.0)
+Config/testthat/edition: 3
+Config/roxygen2/version: 8.1.0
+Depends: R (>= 3.5)
+LazyData: true
+NeedsCompilation: no
+Packaged: 2026-12-14 14:18:57 UTC; owvis
+Author: Owen Visser [aut, cre],
+  Somnath Datta [aut]
+Maintainer: Owen Visser <owviss@gmail.com>
